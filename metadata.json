@@ -1,0 +1,6 @@
+{
+  "name": "DOCTOR & PATIENT",
+  "description": "Your Health, Your Nutrition, Your Better Life. Complete healthcare education, digestive health center, verified USDA nutrition database, Pakistani PKR market food prices, healthy recipes, and bilingual Urdu/English AI voice assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
